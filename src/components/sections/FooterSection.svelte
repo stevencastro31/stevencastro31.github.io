@@ -6,6 +6,9 @@
         <a href="https://profile.indeed.com/p/stevenjentync-hw6s779">
             <img class="size-10" src="icons/IndeedWhite.svg" alt="indeed icon">
         </a>
+        <a href="https://ph.jobstreet.com/profiles/steven-castro-tzyjm7k0ty">
+            <img class="size-10" src="icons/jobstreet.svg" alt="jobstreet icon">
+        </a>
         <a href="https://github.com/stevencastro31">
             <img class="size-10" src="icons/GitHubWhite.svg" alt="github icon">
         </a>
