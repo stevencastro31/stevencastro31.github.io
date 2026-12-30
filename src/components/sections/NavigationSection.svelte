@@ -3,6 +3,8 @@
 
 	let names: string[] = ["About", "Education", "Skills", "Experience", "Project Work"];
     let menu: boolean = $state(false);
+
+    import favicon from '$lib/assets/favicon-me.png';
 </script>
 
 <div class="w-screen flex md:place-content-around h-16 bg-gray-100 fixed top-0 z-50">
@@ -29,6 +31,7 @@
 
     <!-- Desktop -->
     <a href="/#lead" class="hidden md:flex">
+        <img src={favicon} alt="avatar" class="m-2"/>
         <p class="h-16 text-xl w-fit p-4 text-center hover:text-blue-600 hover:bg-gray-200">Steven Castro</p>
     </a>
 

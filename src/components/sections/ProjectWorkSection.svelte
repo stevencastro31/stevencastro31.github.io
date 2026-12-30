@@ -10,7 +10,7 @@
     <!-- Content -->
     <div class="w-full xl:max-w-3/6 text-justify">
         <SectionHeader text="Project Work" isLeft={true} isLight={false}/>
-        <div class="flex w-full">
+        <div class="flex w-full min-h-160 md:min-h-40">
             <ProjectWorkCard/>
         </div>
     </div>
